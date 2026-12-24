@@ -1,6 +1,4 @@
 numpy
 pandas
 scikit-learn
-pdfplumber
-python-docx
-
+p
